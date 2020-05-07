@@ -5,22 +5,22 @@ Teams will have any number of fanciful explanations for why their deployment fai
 1. Determine the “build Id” from the CI/CD Build Details tab in the Build Id column. 
 2. The first number determines the build type: 1,000’s are Parameterized builds and 500,0X are auto deploys
 1. Take the back end of the number, stripping off the 1,000 or 500,00X to determine the actual Jenkins Build Id
-1. Go to Jenkins, either VA_SFDC_Auto_Build or VA_SFDC_Parameterized_Build, look for the Build Id from #2, hover over the number and select the Console Output option, to see how the build performed
+1. Go to Jenkins, either DEVOPS_SFDC_Auto_Build or DEVOPS_SFDC_Parameterized_Build, look for the Build Id from #2, hover over the number and select the Console Output option, to see how the build performed
 
 There’s a ton of stuff going on in there, but you can see the result of the build following a section like below: setEnv:
 ***
 
 [echo] build.xml VERSION 101.33...............<br>
      [echo] Environment          : UAT<br>
-     [echo]         ServerURL    : https://va--UAT.my.salesforce.com<br>
-     [echo]          username    : william.steele6@va.gov.uat<br>
-     [echo] deploy full location  : /var/lib/jenkins/workspace/VA_SFDC_Parameterized_Build/deploy<br>
-     [echo]    deploy location    : /var/lib/jenkins/workspace/VA_SFDC_Parameterized_Build/deploy<br>
+     [echo]         ServerURL    : https://work--UAT.my.salesforce.com<br>
+     [echo]          username    : william.steele6@work.com.uat<br>
+     [echo] deploy full location  : /var/lib/jenkins/workspace/DEVOPS_SFDC_Parameterized_Build/deploy<br>
+     [echo]    deploy location    : /var/lib/jenkins/workspace/DEVOPS_SFDC_Parameterized_Build/deploy<br>
      [echo] deploy check location : ../deploy/check<br>
-     [echo] repo full location    : /var/lib/jenkins/workspace/VA_SFDC_Parameterized_Build<br>
-     [echo]      repo location    : /var/lib/jenkins/workspace/VA_SFDC_Parameterized_Build<br>
-     [echo]         unpackaged    : Package_CCTRKNG-ENH-000716.xml<br>
-     [echo]             branch    : CCTRKNG-ENH-000716<br>
+     [echo] repo full location    : /var/lib/jenkins/workspace/DEVOPS_SFDC_Parameterized_Build<br>
+     [echo]      repo location    : /var/lib/jenkins/workspace/DEVOPS_SFDC_Parameterized_Build<br>
+     [echo]         unpackaged    : Package_PROJECT-ENH-000716.xml<br>
+     [echo]             branch    : PROJECT-ENH-000716<br>
      [echo]     release branch    : Release_19.9.1<br>
      [echo] =================================================<br>
 ***
