@@ -1,6 +1,6 @@
-Welcome to the va-salesforce-master wiki!
+Welcome to the DevOps-salesforce-master wiki!
 
-# va-salesforce-master
+# DevOps-salesforce-master
 
 <h1>Salesforce CI/CD Framework</h1>
 
